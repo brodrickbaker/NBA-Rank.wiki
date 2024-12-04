@@ -13,6 +13,7 @@
 - Profile Page
   - As a logged in user I should be able to go to my profile page.
   - I should see my top 5 players list.
+  - I should be able to see and update my About Me blurb. 
   - I should be able to see my posts.  
   - I should be able to add and remove players from my top 5 list.
   - Clicking on a post should take me to the corresponding player's page.
