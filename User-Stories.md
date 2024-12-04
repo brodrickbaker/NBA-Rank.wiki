@@ -8,8 +8,8 @@
 
 ## Logged in user
 - Player Page 
- - As a logged in user I should be able to create a post on a player’s page or reply to an existing post.
- - I should be able to like a player.
+  - As a logged in user I should be able to create a post on a player’s page or reply to an existing post.
+  - I should be able to like a player.
 - Profile Page
  - As a logged in user I should be able to go to my profile page.
  - I should see my top 5 players list.
