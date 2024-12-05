@@ -1,1 +1,1 @@
-![](https://dbdiagram.io/d/NBA-Rank-671e7c3397a66db9a36c9f6e)
+![NBA-Rank](https://github.com/user-attachments/assets/1980e857-18e9-4155-bb0a-a2f6793eb1db)
