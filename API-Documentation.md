@@ -216,3 +216,127 @@ user's information.
       }
     }
     ```
+## POSTS
+
+### Get all player posts
+
+Returns all posts for player by id.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * Route path: /api/posts/:playerId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Posts": [
+        {
+          "id": 1,
+          "userId": 1,
+          "title": "Post title",
+          "body": "Post body",
+          "playerId": 234
+        }
+      ]
+    }
+    ```
+* Error response: Couldn't find a player with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Player couldn't be found"
+    }
+    ```
+
+
+### Get all Posts from the Current User
+
+Returns all the posts created by the current user.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * Route path: /api/posts/current
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Posts": [
+        {
+          "id": 1,
+          "userId": 1,
+          "title": "Post title",
+          "body": "Post body",
+          "playerId": 234
+        }
+      ]
+    }
+    ```
+
+### Create a Post
+
+Creates and returns a new post.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * Route path: /api/posts
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+     {
+          "title": "Post title",
+          "body": "Post body",
+     }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+       {
+          "id": 1,
+          "userId": 1,
+          "title": "Post title",
+          "body": "Post body",
+          "playerId": 234
+       }
+    ```
+
+* Error Response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Bad Request",
+      "errors": {
+        "title": "Title is required",
+        "body": "Body is required",
+      }
+    }
+    ```
