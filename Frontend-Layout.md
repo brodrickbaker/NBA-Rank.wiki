@@ -7,6 +7,8 @@
 - Contains users top 5 list
 - Displays all user posts
 - Allows user to set and display "about me" blurb.
+## Category Page `/:category`
+- Displays top 25 players in selected category
 ## Player Page `/players/:playerId`
 - Displays stats of selected player
 - Displays number of likes player has
