@@ -340,3 +340,101 @@ Creates and returns a new post.
       }
     }
     ```
+## Edit a Post 
+
+Updates an existing post.
+
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * Route path: /api/posts
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+     {
+          "title": "Post title",
+          "body": "Post body",
+     }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+       {
+          "id": 1,
+          "userId": 1,
+          "title": "Post title",
+          "body": "Post body",
+          "playerId": 234
+       }
+    ```
+* Error Response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Bad Request",
+      "errors": {
+        "title": "Title is required",
+        "body": "Body is required",
+      }
+    }
+    ```
+* Error Response: User not authorized
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Forbidden"
+    }
+    ```
+
+### Delete a Post
+
+Delete an existing post.
+
+* Require Authentication: true
+* Request
+  * Method: Delete
+  * Route path: /api/posts
+  * Headers:
+    * Content-Type: application/json
+  * Body: none
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+       {
+          "message": "Successfully Deleted"
+       }
+    ```
+
+* Error Response: User not authorized
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Forbidden"
+    }
+    ```
+
+## Lists
