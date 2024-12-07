@@ -656,7 +656,9 @@ Add a like for a player.
        }
     ```
 
-Remove a like.
+## Remove a like
+
+Remove an existing like.
 
 * Require Authentication: true
 * Request
