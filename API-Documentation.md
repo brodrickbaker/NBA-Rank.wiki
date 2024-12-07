@@ -259,7 +259,6 @@ Returns all posts for player by id.
     }
     ```
 
-
 ### Get all Posts from the Current User
 
 Returns all the posts created by the current user.
@@ -437,7 +436,7 @@ Delete an existing post.
     }
     ```
 
-## Lists
+## LISTS
 
 ### Get Top 5 List of the Current User
 
@@ -580,6 +579,104 @@ Delete an existing player from a top 5 list.
        }
     ```
 
+* Error Response: User not authorized
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Forbidden"
+    }
+    ```
+
+## LIKES
+
+### Get all Likes for a player
+
+Returns all the likes for a player by id.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * Route path: /api/likes/:playerId
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "Likes": [
+        {
+          "userId": 1,
+        },
+        {
+          "userId": 2,
+        },
+        {
+          "userId": 3,
+        }
+      ]
+    }
+    ```
+
+### Add a like
+
+Add a like for a player.
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * Route path: /api/likes/:playerId
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+     {
+          "userId: 1,
+     }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+       {
+          "userId": 1,
+          "playerId": 234
+       }
+    ```
+
+Remove a like.
+
+* Require Authentication: true
+* Request
+  * Method: Delete
+  * Route path: /api/likes/:playerId
+  * Headers:
+    * Content-Type: application/json
+  * Body: none
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+       {
+         "message": "successfully deleted",
+       }
+    ```
 * Error Response: User not authorized
   * Status Code: 403
   * Headers:
