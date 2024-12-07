@@ -297,7 +297,7 @@ Creates and returns a new post.
 * Require Authentication: true
 * Request
   * Method: POST
-  * Route path: /api/posts
+  * Route path: /api/posts/:playerId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -347,7 +347,7 @@ Updates an existing post.
 * Require Authentication: true
 * Request
   * Method: PUT
-  * Route path: /api/posts
+  * Route path: /api/posts/:postId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -408,7 +408,7 @@ Delete an existing post.
 * Require Authentication: true
 * Request
   * Method: Delete
-  * Route path: /api/posts
+  * Route path: /api/posts/:postId
   * Headers:
     * Content-Type: application/json
   * Body: none
@@ -438,3 +438,151 @@ Delete an existing post.
     ```
 
 ## Lists
+
+### Get Top 5 List of the Current User
+
+Returns user top 5 list.
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * Route path: /api/lists/current
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "id": 1,
+      "userId": 1,
+      "player1": 234,
+      "player2": 123,
+      "player3": 345,
+      "player4": 456,
+      "player5": null, 
+
+    }
+    ```
+* Error response: Couldn't find a user with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "User couldn't be found"
+    }
+    ```
+## Add a player to your list 
+
+Updates an existing list.
+
+* Require Authentication: true
+* Request
+  * Method: PUT
+  * Route path: /api/posts
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+     {
+          "player": 678,
+     }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+       {
+          "id": 1,
+          "userId": 1,
+          "player1": 234,
+          "player2": 123,
+          "player3": 345,
+          "player4": 456,
+          "player5": 678, 
+       }
+    ```
+* Error Response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Bad Request",
+      "errors": {
+           "player": "Player not found"
+      }
+    }
+    ```
+
+* Error Response: User already has 5 players on list
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Can only have 5 players, must delete one first",
+    }
+    ```
+* Error Response: User not authorized
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Forbidden"
+    }
+    ```
+
+### Delete a Post
+
+Delete an existing post.
+
+* Require Authentication: true
+* Request
+  * Method: Delete
+  * Route path: /api/posts
+  * Headers:
+    * Content-Type: application/json
+  * Body: none
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+       {
+          "message": "Successfully Deleted"
+       }
+    ```
+
+* Error Response: User not authorized
+  * Status Code: 403
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Forbidden"
+    }
+    ```
