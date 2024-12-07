@@ -655,7 +655,17 @@ Add a like for a player.
           "playerId": 234
        }
     ```
+* Error Response: User has already liked player 
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
 
+    ```json
+    {
+      "message": "Player already liked",
+    }
+    ```
 ### Remove a like
 
 Remove an existing like.
