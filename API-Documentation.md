@@ -463,8 +463,7 @@ Returns user top 5 list.
       "player2": 123,
       "player3": 345,
       "player4": 456,
-      "player5": null, 
-
+      "player5": null
     }
     ```
 * Error response: Couldn't find a user with the specified id
@@ -485,7 +484,7 @@ Updates an existing list.
 * Require Authentication: true
 * Request
   * Method: PUT
-  * Route path: /api/posts
+  * Route path: /api/lists/:listid
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -551,14 +550,14 @@ Updates an existing list.
     }
     ```
 
-### Delete a Post
+### Delete a Player from a list
 
-Delete an existing post.
+Delete an existing player from a top 5 list.
 
 * Require Authentication: true
 * Request
   * Method: Delete
-  * Route path: /api/posts
+  * Route path: /api/lists/:listId/:playerId
   * Headers:
     * Content-Type: application/json
   * Body: none
@@ -571,7 +570,13 @@ Delete an existing post.
 
     ```json
        {
-          "message": "Successfully Deleted"
+         "id": 1,
+         "userId": 1,
+         "player1": 234,
+         "player2": 123,
+         "player3": 345,
+         "player4": 456,
+         "player5": null
        }
     ```
 
