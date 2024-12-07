@@ -339,7 +339,7 @@ Creates and returns a new post.
       }
     }
     ```
-## Edit a Post 
+### Edit a Post 
 
 Updates an existing post.
 
@@ -476,7 +476,7 @@ Returns user top 5 list.
       "message": "User couldn't be found"
     }
     ```
-## Add a player to your list 
+### Add a player to your list 
 
 Updates an existing list.
 
@@ -656,7 +656,7 @@ Add a like for a player.
        }
     ```
 
-## Remove a like
+### Remove a like
 
 Remove an existing like.
 
