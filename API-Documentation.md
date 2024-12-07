@@ -639,7 +639,7 @@ Add a like for a player.
 
     ```json
      {
-          "userId: 1,
+          "userId": 1,
      }
     ```
 
