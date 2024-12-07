@@ -218,7 +218,7 @@ user's information.
     ```
 ## POSTS
 
-### Get all player posts
+### Get all about a specified player
 
 Returns all posts for player by id.
 
