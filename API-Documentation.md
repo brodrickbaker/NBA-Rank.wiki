@@ -59,7 +59,8 @@ Returns the information about the current user that is logged in.
         "firstName": "John",
         "lastName": "Smith",
         "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
+        "username": "JohnSmith",
+        "about": null
       }
     }
     ```
@@ -109,7 +110,8 @@ information.
         "firstName": "John",
         "lastName": "Smith",
         "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
+        "username": "JohnSmith",
+        "about": null
       }
     }
     ```
@@ -150,7 +152,7 @@ user's information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * Route path: /api/users
+  * Route path: /api/users/:id
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -178,7 +180,8 @@ user's information.
         "firstName": "John",
         "lastName": "Smith",
         "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
+        "username": "JohnSmith",
+        "about": null
       }
     }
     ```
@@ -216,6 +219,51 @@ user's information.
       }
     }
     ```
+### Update about
+
+Allows user to update their about section
+
+* Require Authentication: false
+* Request
+  * Method: PUT
+  * Route path: /api/users/:id
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "about": "I love basketball! My favorite team is the Lakers!"
+    }
+    ```
+
+* Successful Response
+  * Status Code: 201
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Successfully updated"
+    }
+    ```
+
+* Error response: Body validation errors
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Bad Request", 
+      "errors": {
+        "about": "message required"
+      }
+    }
+    ```
+
 ## POSTS
 
 ### Get all about a specified player
