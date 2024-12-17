@@ -290,7 +290,7 @@ Returns all posts for player by id.
           "userId": 1,
           "title": "Post title",
           "body": "Post body",
-          "playerId": 234
+          "playerId": "5e86a9c3-b4d0-4fe1-a551-acd83e5d60eb"
         }
       ]
     }
@@ -331,7 +331,7 @@ Returns all the posts created by the current user.
           "userId": 1,
           "title": "Post title",
           "body": "Post body",
-          "playerId": 234
+          "playerId": "5e86a9c3-b4d0-4fe1-a551-acd83e5d60eb"
         }
       ]
     }
@@ -368,7 +368,7 @@ Creates and returns a new post.
           "userId": 1,
           "title": "Post title",
           "body": "Post body",
-          "playerId": 234
+          "playerId": "5e86a9c3-b4d0-4fe1-a551-acd83e5d60eb"
        }
     ```
 
@@ -418,7 +418,7 @@ Updates an existing post.
           "userId": 1,
           "title": "Post title",
           "body": "Post body",
-          "playerId": 234
+          "playerId": "5e86a9c3-b4d0-4fe1-a551-acd83e5d60eb"
        }
     ```
 * Error Response: Body validation errors
@@ -504,13 +504,13 @@ Returns user top 5 list.
 
     ```json
     {
-      "id": 1,
-      "userId": 1,
-      "player1": 234,
-      "player2": 123,
-      "player3": 345,
-      "player4": 456,
-      "player5": null
+         "id": 1,
+         "userId": 1,
+         "player1": "5e86a9c3-b4d0-4fe1-a551-acd83e5d60eb",
+         "player2": "2da18268-82d4-4b40-a296-7ceddd435d0b",
+         "player3": "52cd8137-c791-4569-ad70-433e25d34882",
+         "player4": "98e2cdeb-69dc-499c-a853-84c32c714924",
+         "player5": null
     }
     ```
 * Error response: Couldn't find a user with the specified id
@@ -538,7 +538,7 @@ Updates an existing list.
 
     ```json
      {
-          "player": 678,
+          "player": "5e86a9c3-b4d0-4fe1-a551-acd83e5d60eb"
      }
     ```
 
@@ -550,13 +550,13 @@ Updates an existing list.
 
     ```json
        {
-          "id": 1,
-          "userId": 1,
-          "player1": 234,
-          "player2": 123,
-          "player3": 345,
-          "player4": 456,
-          "player5": 678, 
+         "id": 1,
+         "userId": 1,
+         "player1": "5e86a9c3-b4d0-4fe1-a551-acd83e5d60eb",
+         "player2": "2da18268-82d4-4b40-a296-7ceddd435d0b",
+         "player3": "52cd8137-c791-4569-ad70-433e25d34882",
+         "player4": "98e2cdeb-69dc-499c-a853-84c32c714924",
+         "player5": "75fc46eb-71d8-4d1a-984f-3747ccd7a4c9"
        }
     ```
 * Error Response: Body validation errors
@@ -619,10 +619,10 @@ Delete an existing player from a top 5 list.
        {
          "id": 1,
          "userId": 1,
-         "player1": 234,
-         "player2": 123,
-         "player3": 345,
-         "player4": 456,
+         "player1": "5e86a9c3-b4d0-4fe1-a551-acd83e5d60eb",
+         "player2": "2da18268-82d4-4b40-a296-7ceddd435d0b",
+         "player3": "52cd8137-c791-4569-ad70-433e25d34882",
+         "player4": "98e2cdeb-69dc-499c-a853-84c32c714924",
          "player5": null
        }
     ```
@@ -700,7 +700,7 @@ Add a like for a player.
     ```json
        {
           "userId": 1,
-          "playerId": 234
+          "playerId": "5e86a9c3-b4d0-4fe1-a551-acd83e5d60eb"
        }
     ```
 * Error Response: User has already liked player 
