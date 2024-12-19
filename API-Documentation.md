@@ -613,7 +613,7 @@ Delete an existing player from a top 5 list.
 * Require Authentication: true
 * Request
   * Method: Delete
-  * Route path: /api/lists/:listId/:playerId
+  * Route path: /api/lists/current/:playerId
   * Headers:
     * Content-Type: application/json
   * Body: none
