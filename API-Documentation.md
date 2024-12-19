@@ -559,18 +559,15 @@ Updates an existing list.
          "player5": "75fc46eb-71d8-4d1a-984f-3747ccd7a4c9"
        }
     ```
-* Error Response: Body validation errors
-  * Status Code: 400
+* Error response: Couldn't find a list with the specified user id
+  * Status Code: 404
   * Headers:
     * Content-Type: application/json
   * Body:
 
     ```json
     {
-      "message": "Bad Request",
-      "errors": {
-           "player": "Player not found"
-      }
+      "message": "List couldn't be found"
     }
     ```
 
