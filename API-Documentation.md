@@ -582,6 +582,18 @@ Updates an existing list.
       "message": "Can only have 5 players, must delete one first",
     }
     ```
+* Error Response: Specified player already on list
+  * Status Code: 400
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "This player is already on your list",
+    }
+    ```
+
 * Error Response: User not authorized
   * Status Code: 403
   * Headers:
