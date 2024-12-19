@@ -513,7 +513,7 @@ Returns user top 5 list.
          "player5": null
     }
     ```
-* Error response: Couldn't find a user with the specified id
+* Error response: Couldn't find a list with the specified user id
   * Status Code: 404
   * Headers:
     * Content-Type: application/json
@@ -521,7 +521,7 @@ Returns user top 5 list.
 
     ```json
     {
-      "message": "User couldn't be found"
+      "message": "List couldn't be found"
     }
     ```
 ### Add a player to your list 
