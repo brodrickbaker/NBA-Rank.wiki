@@ -288,7 +288,7 @@ Returns all posts for player by id.
         {
           "id": 1,
           "userId": 1,
-          "username": "Demo",
+          "username": "JohnSmith",
           "title": "Post title",
           "body": "Post body",
           "playerId": "5e86a9c3-b4d0-4fe1-a551-acd83e5d60eb"
@@ -330,7 +330,7 @@ Returns all the posts created by the current user.
         {
           "id": 1,
           "userId": 1,
-          "username": "Demo",
+          "username": "JohnSmith",
           "title": "Post title",
           "body": "Post body",
           "playerId": "5e86a9c3-b4d0-4fe1-a551-acd83e5d60eb"
